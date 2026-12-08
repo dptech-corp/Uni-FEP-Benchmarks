@@ -34,8 +34,8 @@ For more details, please refer to our [FEP Open Challenge introduction](https://
 
 
 ## Summary of Benchmark Results
-**Total Systems**: 596  
-**Total Ligands**: 11344
+**Total Systems**: 598  
+**Total Ligands**: 11368
 ![RMSE Distribution](rmse_distribution.png)
 ![Kendall's tau Distribution](tau_distribution.png)
 | Series | Target | N_Ligands | RMSE (kcal/mol) | R² | Kendall's tau | Description |
@@ -54,7 +54,7 @@ For more details, please refer to our [FEP Open Challenge introduction](https://
 | ChEMBL | AR | 9 | 1.37 | 0.31 | 0.28 | CHEMBL896869 |
 | ChEMBL | ATAD2 | 15 | 0.24 | 0.45 | 0.48 | CHEMBL4359589|g1 |
 | ChEMBL | ATAD2 | 9 | 0.55 | 0.77 | 0.70 | CHEMBL4359589|g2 |
-| ChEMBL | ATAD2 | 15 | 0.68 | 0.45 | 0.42 | CHEMBL4359589|g3 |
+| ChEMBL | ATAD2 | 12 | 0.57 | 0.57 | 0.63 | CHEMBL4359589|g3 |
 | ChEMBL | AURKA | 15 | 0.53 | 0.50 | 0.52 | CHEMBL1031294|g2 |
 | ChEMBL | AURKA | 30 | 0.80 | 0.32 | 0.15 | CHEMBL1656337 |
 | ChEMBL | AURKA | 7 | 1.12 | 0.79 | 0.59 | CHEMBL2382841 |
@@ -318,6 +318,7 @@ For more details, please refer to our [FEP Open Challenge introduction](https://
 | ChEMBL | KLK3 | 26 | 1.01 | 0.61 | 0.64 | CHEMBL4844448 |
 | ChEMBL | KLK7 | 17 | 0.74 | 0.18 | 0.39 | CHEMBL4125121 |
 | ChEMBL | LCK | 8 | 1.48 | 0.47 | 0.43 | CHEMBL4308758 |
+| ChEMBL | LCK | 16 | 0.55 | 0.57 | 0.51 | CHEMBL706269|g2 |
 | ChEMBL | LCK | 19 | 0.93 | 0.36 | 0.34 | CHEMBL902547 |
 | ChEMBL | LCK | 11 | 0.59 | 0.74 | 0.64 | CHEMBL903614 |
 | ChEMBL | LCK | 32 | 1.98 | 0.31 | 0.40 | CHEMBL913225 |
@@ -579,6 +580,7 @@ For more details, please refer to our [FEP Open Challenge introduction](https://
 | ChEMBL | WDR5 | 38 | 1.78 | 0.47 | 0.56 | CHEMBL3875502 |
 | ChEMBL | WEE1 | 10 | 1.44 | 0.48 | 0.58 | CHEMBL5230681 |
 | ChEMBL | WEE1 | 15 | 1.05 | 0.55 | 0.40 | CHEMBL829373|g2 |
+| ChEMBL | WEE1 | 11 | 1.00 | 0.70 | 0.67 | CHEMBL829373|g3 |
 | Covalent | CAPN1 | 7 | 0.70 | 0.02 | -0.05 | Chatterjee1996 |
 | Covalent | CRUZAIN | 20 | 0.86 | 0.43 | 0.36 | Avelar2015 |
 | Covalent | hCatL | 8 | 0.86 | 0.47 | 0.69 | Bonatto2021 |
