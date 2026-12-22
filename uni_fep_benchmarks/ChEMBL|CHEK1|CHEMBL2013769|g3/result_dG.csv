@@ -1,0 +1,16 @@
+ligand_smiles,ligand_name,exp_dG (kcal/mol),fep_dG (kcal/mol),fep_dG_std (kcal/mol)
+[H]c1nc([H])c([H])c(-c2c([H])c([H])c3c(N([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c1[H],CHEMBL2012864_130.0_nM,-9.3900,-11.2833,0.0480
+[H]OC([H])([H])c1c([H])c2nn([H])c(=O)n2c2c([H])c(-c3oc([H])c([H])c3[H])c([H])c([H])c12,CHEMBL2012882_20.0_nM,-10.5000,-9.5243,0.1588
+[H]c1oc(-c2c([H])c([H])c3c(N([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c([H])c1[H],CHEMBL2012863_10.0_nM,-10.9100,-9.9647,0.0479
+[H]c1sc([H])c(-c2c([H])c([H])c3c(N([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c1[H],CHEMBL2012857_6.0_nM,-11.2200,-10.3295,0.3606
+[H]c1c(Br)c([H])c2c(c1[H])c(N([H])[H])c([H])c1nn([H])c(=O)n12,CHEMBL2012854_300.0_nM,-8.9000,-9.7294,0.0551
+[H]c1c(-c2c([H])c([H])c([H])n2[H])c([H])c2c(c1[H])c(N([H])[H])c([H])c1nn([H])c(=O)n12,CHEMBL2012861_30.0_nM,-10.2600,-10.8863,0.0346
+[H]OC([H])([H])c1c([H])c2nn([H])c(=O)n2c2c([H])c(-c3sc([H])c([H])c3[H])c([H])c([H])c12,CHEMBL2012877_10.0_nM,-10.9100,-10.3398,0.1123
+[H]OC([H])([H])c1c([H])c([H])c(-c2c([H])c([H])c3c(C([H])([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c([H])c1[H],CHEMBL1223456_10.0_nM,-10.9100,-10.5574,0.0505
+[H]c1oc([H])c(-c2c([H])c([H])c3c(N([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c1[H],CHEMBL2012862_40.0_nM,-10.0900,-10.4228,0.0649
+[H]OC([H])([H])c1c([H])c2nn([H])c(=O)n2c2c([H])c(-c3c([H])nn([H])c3[H])c([H])c([H])c12,CHEMBL2012880_20.0_nM,-10.5000,-10.2267,0.0960
+[H]OC([H])([H])c1c([H])c2nn([H])c(=O)n2c2c([H])c(-c3c([H])oc([H])c3[H])c([H])c([H])c12,CHEMBL2012883_30.0_nM,-10.2600,-10.5172,0.0851
+[H]c1nn([H])c([H])c1-c1c([H])c([H])c2c(N([H])[H])c([H])c3nn([H])c(=O)n3c2c1[H],CHEMBL2012860_20.0_nM,-10.5000,-10.7121,0.0650
+[H]c1sc(-c2c([H])c([H])c3c(N([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c([H])c1[H],CHEMBL2012856_10.0_nM,-10.9100,-10.7698,0.1933
+[H]c1c([H])c([H])c2c(c1[H])c(C([H])([H])[H])c([H])c1nn([H])c(=O)n12,CHEMBL487274_800.0_nM,-8.3200,-8.2604,0.0618
+[H]c1sc(-c2c([H])c([H])c3c(C([H])([H])[H])c([H])c4nn([H])c(=O)n4c3c2[H])c([H])c1[H],CHEMBL1223524_20.0_nM,-10.5000,-10.5561,0.0733
