@@ -1,0 +1,12 @@
+ligand_smiles,ligand_name,exp_dG (kcal/mol),fep_dG (kcal/mol),fep_dG_std (kcal/mol)
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C(F)(F)F)c([H])nc3c2nc(-c2c([H])c([H])c(Br)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315573_700.0_nM_2,-8.4000,-11.5673,0.1011
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C([H])([H])[H])c([H])nc3c2c([H])c([H])n3[H])c([H])c1[H],CHEMBL2315575_8800.0_nM_2,-6.9000,-4.1074,0.0392
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C(F)(F)F)c([H])nc3c2nc(-c2c([H])c([H])c(F)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315572_130.0_nM_2,-9.3900,-11.2762,0.0647
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c([H])c([H])nc3c2c([H])c(-c2c([H])c([H])c(F)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315576_4800.0_nM_2,-7.2600,-5.4836,0.1146
+[H]c1nc(N([H])C([H])([H])c2c(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])nc([H])c([H])c2[H])c2c([H])c([H])n([H])c2n1,CHEMBL2315559_8900.0_nM,-6.8900,-5.6171,0.0398
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C(F)(F)F)c([H])nc3c2c([H])c(-c2c([H])c([H])c(F)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315584_37.0_nM,-10.1400,-11.3071,0.0380
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C#N)c([H])nc3c2c([H])c([H])n3[H])c([H])c1[H],CHEMBL2315578_2400.0_nM,-7.6700,-6.6532,0.0383
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C#N)c([H])nc3c2c([H])c(-c2c([H])c([H])nc(C([H])([H])[H])c2[H])n3[H])c([H])c1[H],CHEMBL2315583_220.0_nM,-9.0800,-9.9382,0.0403
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C([H])([H])[H])c([H])nc3c2c([H])c(-c2c([H])c([H])c(F)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315577_910.0_nM_2,-8.2400,-7.7573,0.1062
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C#N)c([H])nc3c2c([H])c(-c2c([H])c([H])c(F)c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315580_177.0_nM,-9.2100,-9.5185,0.0312
+[H]c1nc(N(C([H])([H])[H])S(=O)(=O)C([H])([H])[H])c(C([H])([H])N([H])c2c(C#N)c([H])nc3c2c([H])c(-c2c([H])c([H])c([H])c([H])c2[H])n3[H])c([H])c1[H],CHEMBL2315579_195.0_nM,-9.1500,-9.1040,0.0432
