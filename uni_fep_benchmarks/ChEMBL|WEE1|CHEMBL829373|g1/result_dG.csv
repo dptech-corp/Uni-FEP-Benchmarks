@@ -1,0 +1,14 @@
+ligand_smiles,ligand_name,exp_dG (kcal/mol),fep_dG (kcal/mol),fep_dG_std (kcal/mol)
+[H]Oc1c([H])c([H])c([H])c(OC([H])([H])[H])c1-c1c([H])c2c([H])nc(N([H])c3c([H])c([H])c([H])c([H])c3[H])nc2n(C([H])([H])[H])c1=O,CHEMBL180290_11000.0_nM,-6.7600,-2.5915,0.3988
+[H]OC([H])([H])c1c([H])c([H])c(Cl)c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c([H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c1Cl,CHEMBL180035_3500.0_nM,-7.4400,-9.6426,0.1835
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(C([H])([H])[H])c(OC([H])([H])[H])c([H])c(OC([H])([H])[H])c4C([H])([H])[H])c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL359824_33000.0_nM,-6.1100,-3.9182,0.6657
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(Cl)c([H])c([H])c([H])c4OC([H])([H])[H])c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL181282_3400.0_nM,-7.4600,-6.1969,0.3575
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(Cl)c([H])c([H])c(C([H])([H])[H])c4Cl)c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL360689_50000.0_nM,-5.8700,-7.0948,0.1206
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(Cl)c([H])c(N([H])[H])c([H])c4Cl)c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL181982_3700.0_nM,-7.4100,-8.2964,0.1206
+[H]c1c([H])c(Cl)c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c(C([H])([H])C([H])([H])C([H])([H])C(=O)OC([H])([H])C([H])([H])N5C([H])([H])C([H])([H])C([H])([H])C([H])([H])C5([H])[H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c(Cl)c1[H],CHEMBL362692_142.0_nM_2,-9.3400,-10.1653,0.1940
+[H]Oc1c([H])c([H])c(Cl)c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c([H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c1Cl,CHEMBL181233_74.0_nM,-9.7300,-10.5256,0.2017
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(Cl)c([H])c([H])c(N([H])[H])c4Cl)c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL181476_2600.0_nM,-7.6200,-8.2998,0.4138
+[H]c1c([H])c(Cl)c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c(C([H])([H])C([H])([H])C([H])([H])C(=O)OC([H])([H])C([H])([H])N5C([H])([H])C([H])([H])OC([H])([H])C5([H])[H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c(Cl)c1[H],CHEMBL362862_95.0_nM,-9.5800,-10.1223,0.1943
+[H]Oc1c([H])c(O[H])c(Cl)c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c([H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c1Cl,CHEMBL361347_140.0_nM_2,-9.3500,-9.7280,0.3623
+[H]c1c([H])c([H])c(N([H])c2nc([H])c3c([H])c(-c4c(Cl)c([H])c([H])c(C(=O)N([H])[H])c4Cl)c(=O)n(C([H])([H])[H])c3n2)c([H])c1[H],CHEMBL179806_8600.0_nM,-6.9100,-6.9719,0.4501
+[H]Oc1c([H])c(O[H])c(C([H])([H])[H])c(-c2c([H])c3c([H])nc(N([H])c4c([H])c([H])c([H])c([H])c4[H])nc3n(C([H])([H])[H])c2=O)c1C([H])([H])[H],CHEMBL178439_1000.0_nM,-8.1900,-8.2167,0.2304
